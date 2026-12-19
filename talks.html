@@ -6,7 +6,7 @@
 <title>Talks &amp; Awards | Ritesh Kumar Meena</title>
 <meta name="description" content="Talks, posters, awards and training of Ritesh Kumar Meena, including a contributed talk at ECMTB 2026 and the Landahl Travel Grant from the Society for Mathematical Biology.">
 <link rel="canonical" href="https://ritesh-km-git.github.io/talks.html">
-<link rel="stylesheet" href="style.css?v=20261219101753">
+<link rel="stylesheet" href="style.css?v=20261219102102">
 <script data-goatcounter="https://ritesh18kumar11.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -117,7 +117,9 @@
     function show(tile) {
       hide();
       var img = tile.querySelector("img"), r = tile.getBoundingClientRect();
-      var k = parseFloat(tile.getAttribute("data-zoom")) || 1.9, w = r.width * k, h = r.height * k;
+      var k = parseFloat(tile.getAttribute("data-zoom")) || 1.9;
+      k = Math.min(k, (window.innerWidth - 16) / r.width, (window.innerHeight - 16) / r.height);
+      var w = r.width * k, h = r.height * k;
       var cx = r.left + r.width / 2, cy = r.top + r.height / 2;
       var left = Math.min(Math.max(8, cx - w / 2), window.innerWidth - w - 8);
       var top = Math.min(Math.max(8, cy - h / 2), window.innerHeight - h - 8);
