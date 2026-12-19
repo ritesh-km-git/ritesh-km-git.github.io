@@ -20,7 +20,7 @@ a { color: var(--accent); }
 
 /* Top bar */
 .topbar { border-bottom: 1px solid var(--rule); }
-.topbar-inner { max-width: 1140px; margin: 0 auto; padding: 14px 24px; display: flex;
+.topbar-inner { max-width: 1000px; margin: 0 auto; padding: 14px 24px; display: flex;
   justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-family: var(--sans); }
 .brand { font-weight: 600; color: var(--fg); text-decoration: none; font-size: 0.98rem; }
 .menu { display: flex; flex-wrap: wrap; gap: 2px 4px; margin: 0; padding: 0; list-style: none; font-size: 0.86rem; }
@@ -28,7 +28,7 @@ a { color: var(--accent); }
 .menu a:hover { color: var(--accent); background: var(--accent-soft); }
 .menu a[aria-current="page"] { color: var(--accent); background: var(--accent-soft); }
 
-.wrap { max-width: 1140px; margin: 0 auto; padding: 48px 24px 64px; }
+.wrap { max-width: 1000px; margin: 0 auto; padding: 48px 24px 64px; }
 h1 { font-size: 2.2rem; line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.01em; font-weight: 600; }
 .lede { color: var(--muted); font-size: 1.08rem; margin: 0 0 8px; }
 h2 { font-family: var(--sans); font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase;
@@ -115,7 +115,7 @@ ul.dated .detail { display: block; color: var(--muted); font-size: 0.93rem; }
 .skill-group { margin-bottom: 22px; }
 .skill-group h3 { margin: 0 0 6px; }
 
-footer { max-width: 1140px; margin: 0 auto; padding: 18px 24px 40px; color: var(--muted);
+footer { max-width: 1000px; margin: 0 auto; padding: 18px 24px 40px; color: var(--muted);
   font-size: 0.85rem; font-family: var(--sans); }
 footer .inner { border-top: 1px solid var(--rule); padding-top: 18px; }
 
