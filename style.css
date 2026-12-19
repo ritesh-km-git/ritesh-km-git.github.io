@@ -229,3 +229,16 @@ ul.dated li > span, ul.dated li > div { min-width: 0; }
 .cite-btn:hover { opacity: .8; }
 .cite-btn.done { color: #2e7d32; text-decoration: none; }
 .collage-nv .n-talk img { object-position: 46% 40%; }
+
+/* Notebook-style insertion: a caret in the line with a word squeezed in above it */
+@font-face { font-family: "Caveat"; font-style: normal; font-weight: 500; font-display: swap;
+  src: url("assets/caveat/caveat-latin-500-normal.woff2") format("woff2"); }
+:root { --pen: #c0392b; }
+@media (prefers-color-scheme: dark) { :root { --pen: #ff8f80; } }
+.caret-ins { position: relative; display: inline-block; width: 0.55em; text-align: center; }
+.caret-ins .caret { font-family: "Caveat", "Segoe Print", "Bradley Hand", cursive; color: var(--pen);
+  font-size: 1.5em; line-height: 1; position: relative; top: 0.3em; }
+.caret-ins .caret::before { content: "^"; }
+.caret-ins ins { position: absolute; left: 50%; bottom: 0.95em; transform: translateX(-50%) rotate(-5deg);
+  white-space: nowrap; text-decoration: none; line-height: 1; color: var(--pen);
+  font-family: "Caveat", "Segoe Print", "Bradley Hand", cursive; font-size: 1.12em; }
