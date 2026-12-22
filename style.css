@@ -242,3 +242,19 @@ ul.dated li > span, ul.dated li > div { min-width: 0; }
 .caret-ins ins { position: absolute; left: 50%; bottom: 0.95em; transform: translateX(-50%) rotate(-5deg);
   white-space: nowrap; text-decoration: none; line-height: 1; color: var(--pen);
   font-family: "Caveat", "Segoe Print", "Bradley Hand", cursive; font-size: 1.12em; }
+
+/* Side projects */
+.project-card { display: grid; grid-template-columns: 1.1fr 1fr; gap: 28px; align-items: start; margin: 28px 0 36px;
+  padding: 20px; border: 1px solid var(--rule); border-radius: 12px; background: var(--chip); }
+.project-shot { display: block; border-radius: 8px; overflow: hidden; border: 1px solid var(--rule); }
+.project-shot img { display: block; width: 100%; height: auto; transition: transform .35s ease; }
+.project-shot:hover img { transform: scale(1.03); }
+.project-body h3 { margin: 0 0 4px; font-size: 1.3rem; }
+.project-tagline { color: var(--muted); margin-bottom: 10px; }
+.project-links { margin: 16px 0 0; display: flex; gap: 10px; flex-wrap: wrap; }
+.btn { font-family: var(--sans); font-size: 0.88rem; display: inline-block; padding: 7px 14px; border-radius: 8px;
+  background: var(--accent); color: #fff; text-decoration: none; border: 1px solid var(--accent); }
+.btn:hover { opacity: .9; }
+.btn-ghost { background: transparent; color: var(--accent); }
+@media (prefers-color-scheme: dark) { .btn { color: #10161b; } .btn-ghost { color: var(--accent); } }
+@media (max-width: 760px) { .project-card { grid-template-columns: 1fr; gap: 16px; } }
